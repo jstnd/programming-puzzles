@@ -111,13 +111,13 @@ fn print_aoc() {
     //     solution_aoc!(year2017, day02);
     // }
 
-    {
-        solution_aoc!(year2019, day01);
-        solution_aoc!(year2019, day02);
-        solution_aoc!(year2019, day03);
-        solution_aoc!(year2019, day04);
-        solution_aoc!(year2019, day05);
-    }
+    // {
+    //     solution_aoc!(year2019, day01);
+    //     solution_aoc!(year2019, day02);
+    //     solution_aoc!(year2019, day03);
+    //     solution_aoc!(year2019, day04);
+    //     solution_aoc!(year2019, day05);
+    // }
 
     // {
     //     solution_aoc!(year2024, day01);
@@ -143,19 +143,23 @@ fn print_aoc() {
     //     solution_aoc!(year2024, day25);
     // }
 
+    // {
+    //     solution_aoc!(year2025, day01);
+    //     solution_aoc!(year2025, day02);
+    //     solution_aoc!(year2025, day03);
+    //     solution_aoc!(year2025, day04);
+    //     solution_aoc!(year2025, day05);
+    //     solution_aoc!(year2025, day06);
+    //     solution_aoc!(year2025, day07);
+    //     solution_aoc!(year2025, day08);
+    //     solution_aoc!(year2025, day09);
+    //     solution_aoc!(year2025, day10);
+    //     solution_aoc!(year2025, day11);
+    //     solution_aoc!(year2025, day12);
+    // }
+
     {
-        solution_aoc!(year2025, day01);
-        solution_aoc!(year2025, day02);
-        solution_aoc!(year2025, day03);
-        solution_aoc!(year2025, day04);
-        solution_aoc!(year2025, day05);
-        solution_aoc!(year2025, day06);
-        solution_aoc!(year2025, day07);
-        solution_aoc!(year2025, day08);
-        solution_aoc!(year2025, day09);
-        solution_aoc!(year2025, day10);
-        solution_aoc!(year2025, day11);
-        solution_aoc!(year2025, day12);
+        solution_aoc!(year2026, day01);
     }
 }
 
