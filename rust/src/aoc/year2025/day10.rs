@@ -1,4 +1,4 @@
-use itertools::{Itertools, Position};
+use itertools::Itertools;
 use microlp::{ComparisonOp, LinearExpr, OptimizationDirection, Problem, Variable};
 
 pub fn part1(input: &str) -> usize {
@@ -25,7 +25,7 @@ fn parse(input: &str) -> Vec<Machine> {
 
             line.split_whitespace().with_position().for_each(
                 |(position, element)| match position {
-                    Position::First => {
+                    _ if position.is_first => {
                         machine.lights =
                             element
                                 .trim_matches(['[', ']'])
@@ -48,7 +48,7 @@ fn parse(input: &str) -> Vec<Machine> {
                                     acc << 1 | (b == b'#') as u16
                                 });
                     }
-                    Position::Last => {
+                    _ if position.is_last => {
                         machine.joltages = element
                             .trim_matches(['{', '}'])
                             .split(",")
@@ -147,5 +147,11 @@ fn fewest_joltage_presses(machine: &Machine) -> usize {
         problem.add_constraint(expression, ComparisonOp::Eq, joltage as f64);
     }
 
-    problem.solve().unwrap().objective().round() as usize
+    problem
+        .solve()
+        .unwrap()
+        .solution()
+        .unwrap()
+        .objective()
+        .round() as usize
 }

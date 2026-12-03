@@ -1,4 +1,4 @@
-use itertools::{Itertools, Position};
+use itertools::Itertools;
 
 use crate::util::array;
 
@@ -47,13 +47,13 @@ fn parse1(input: &str) -> Vec<Problem> {
         line.split_whitespace()
             .enumerate()
             .for_each(|(i, element)| {
-                if position == Position::First {
+                if position.is_first {
                     // Initialize the problem in our list of problems.
                     problems.push(Problem {
                         operands: Vec::new(),
                         operation: Operation::Add,
                     });
-                } else if position == Position::Last {
+                } else if position.is_last {
                     // The last line in the input is the list of operations.
                     // Here, we update the problem's operation with the corresponding operation from the input.
                     problems[i].operation = Operation::from(element);
@@ -73,7 +73,7 @@ fn parse2(input: &str) -> Vec<Problem> {
     let mut numbers: Vec<Vec<char>> = Vec::new();
 
     input.lines().with_position().for_each(|(position, line)| {
-        if position == Position::Last {
+        if position.is_last {
             // The last line in the input is the list of operations.
             // Here, we iterate through each operation and add a new problem to the list of problems.
             line.split_whitespace().for_each(|element| {
